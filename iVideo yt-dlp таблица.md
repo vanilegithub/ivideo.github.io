@@ -53,6 +53,7 @@ iVideo yt-dlp таблица
 |MP4|hvc1.1.6.L180.b0+mp4a.40.2|7680x4320|30|36600k+128k|HLS MPEG-TS|hevc\_4320p\_mp2t|
 |MP4|hvc1.1.6.L183.b0+mp4a.40.2|7680x4320|50|66000k+128k|HLS MPEG-TS|hevc\_4320p50\_mp2t|
 |MP4|hvc1.1.6.L183.b0+mp4a.40.2|7680x4320|60|73300k+128k|HLS MPEG-TS|hevc\_4320p60\_mp2t|
+|MP4|av01.0.00M.08+mp4a.40.29|284x160|15|84k+28k|Progressive MP4|https\_edge\_download|
 |MP4|av01.0.00M.08+mp4a.40.2|320x180|25|-35% HEVC|HLS fMP4|av1\_180p|
 |MP4|av01.0.00M.08+mp4a.40.2|320x180|30|-35% HEVC|HLS fMP4|av1\_180p|
 |MP4|av01.0.01M.08+mp4a.40.2|426x240|25|-35% HEVC|HLS fMP4|av1\_240p|
