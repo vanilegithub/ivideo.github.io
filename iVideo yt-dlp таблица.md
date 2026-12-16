@@ -76,9 +76,15 @@ iVideo yt-dlp таблица
 |MP4|av01.0.16M.08+mp4a.40.2|3840x2160|120|-35% HEVC|HLS fMP4|av1\_2160p120|
 |MP4|av01.0.16M.08+mp4a.40.2|7680x4320|25/30|-38% HEVC|HLS fMP4|av1\_4320p|
 |MP4|av01.0.17M.08+mp4a.40.2|7680x4320|50/60|-38% HEVC|HLS fMP4|av1\_4320p50/60|
-||||||||
+|MP4|hvc1.1.6.L60.b0+mp4a.40.5|180x320|25/30|~274k|HLS fMP4|hevc\_180p\_fMP4|
+|MP4|hvc1.1.6.L63.b0+mp4a.40.2|240x426|25/30|~507k|HLS fMP4|hevc\_240p\_fMP4|
+|MP4|hvc1.1.6.L90.b0+mp4a.40.2|360x640|25/30|~650k|HLS fMP4|hevc\_360p\_fMP4|
+|MP4|hvc1.1.6.L93.b0+mp4a.40.2|576x1024|25/30|~1653k|HLS fMP4|hevc\_576p\_fMP4|
+|MP4|hvc1.1.6.L93.b0+mp4a.40.2|720x1280|25/30|~1949k|HLS fMP4|hevc\_720p\_fMP4|
+|MP4|hvc1.1.6.L120.b0+mp4a.40.2|1080x1920|25/30|~2336k|HLS fMP4|hevc\_1080p\_fMP4|
+|MP4|hvc1.1.6.L150.b0+mp4a.40.2|1440x2560|25/30|~5768k|HLS fMP4|hevc\_1440p\_fMP4|
 
-
+4K Shorts пока не обнаружено, и Shorts в 50/60p.
 
 \*Для аппаратного кодирования AV1 нужна видеокарта Nvidia GeForce RTX 40 или 50 серии
 
